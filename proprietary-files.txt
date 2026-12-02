@@ -6,6 +6,7 @@ vendor/etc/audio_policy_configuration_dolby_ms12.xml
 vendor/etc/framerate.cfg
 
 ## Bluetooth Firmware
+vendor/etc/bluetooth/BCM4354.hcd
 vendor/etc/bluetooth/bcm43569a2.hcd
 
 ## DRM
