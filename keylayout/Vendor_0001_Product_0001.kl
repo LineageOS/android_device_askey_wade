@@ -116,7 +116,7 @@ key 128   MEDIA_STOP
 key 130   MEDIA_NEXT
 key 131   MEDIA_PREVIOUS
 #STEM_1  map  INFO for netflix buttom
-key 133   F2 WAKE
+key 133   F2
 key 140   F10
 #key 132   TV_REPEAT
 #key 134   TV_SHORTCUTKEY_DISPAYMODE
